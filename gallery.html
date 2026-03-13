@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Гaлepeя</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header_row">
+            <a class="brand" href="index.html">
+                <img class="brand-logo" src="imageLogo/1.jpg" alt="Логотип">
+                <div class="brand__text">
+                    <span class="brand__name"></span>
+                    <span class="brand__tag">Гaлepeя</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a class="card tip nav_link" href="index.html">Главная</a> 
+                <a class="card tip nav_link" href="news.html">Новости киберспорта</a> 
+                <a class="card tip nav_link" href="newsgamesteam.html">Новости в мире Steam</a> 
+                <a class="card tip nav_link" href="newsgameepick.html">Новости в мире Epick Games</a> 
+                <a class="card tip nav_link" href="beautifulgameinmanth.html">Лучшие игры в этом месяце</a> 
+                <a class="card tip nav_link" href="gallery.html">Гaлepeя</a> 
+                <a class="card tip nav_link" href="about.html">О проекте</a> 
+                <a class="card tip nav_link" href="contact.html">Koнтaкты</a> 
+            </nav>
+            <button class="btn btn--ghost" id="themeBtn" type="button">Тема</button>
+        </div>
+    </header>
+    <main class="main">
+        <section class="container section">
+            <h1>Галерея</h1>
+            <p class="muted"></p>
+        
+
+            <div class="gallery" id="gallery">
+                <figure class="gallery-item" data-cat="a">
+                    <img src="imagesGalerey/6.JPG" alt="Изображение 1">
+                    <figcaption class="muted">Имя: Данил Крышковец. Псевдоним: donk. Дата рождения: 25 января 2007 года. Место рождения: Томск, Россия. Дисциплина: Counter‑Strike 2 (ранее CS:GO). Команда: Team Spirit (с 2023 года). Роль: рифлер.</figcaption>
+                </figure>
+                <br><figure class="gallery-item" data-cat="b">
+                    <img src="imagesGalerey/7.jpg" alt="Изображение 2">
+                    <figcaption class="muted">Имя: Илья Осипов. Псевдоним: monesy.Дата рождения: 1 мая 2005 года. Место рождения: Орехово‑Зуево, Московская область, Россия. Роль в игре: снайпер. Текущий коллектив: Team Falcons (с 2025 года)
+                </figure>
+                <figure class="gallery-item" data-cat="c">
+                    <br><img src="imagesGalerey/8.jpg" alt="Изображение 3">
+                    <figcaption class="muted">Имя: Максим Лукин Псевдоним: Kyousuke. Возраст: 17 лет (на момент 2025 года). Сфера деятельности: профессиональный игрок в Counter‑Strike 2 (CS2), рифлер. Команда: академия Team Spirit (по состоянию на 2025 год).</figcaption>
+                </figure>
+
+            <div class="modal" id="modal" aria-hidden="true">
+                <div class="modal__backdrop" id="modalBackdrop"></div>
+                <div class="modal__content" role="dialog" aria-modal="true">
+                    <img id="modalImg" alt="увеличенное изображение">
+                    <button class="btn btn--ghost modal__close" id="modalClose" type="button">Закрыть</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer___row">
+            <div class="muted"></div>
+            <div class="muted"></div>
+        </div>
+    </footer>
+    <script src="coding.js"></script>
+</body>
+
+</html>

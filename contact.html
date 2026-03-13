@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    
+    <header class="header">
+        <div class="container header__row"><a class="brand" href="index.html">
+        <img class="brand-logo" src="imageLogo/1.jpg" alt="Логотип">
+        <div class="brand__text">
+            <span class="brand__name">Moй проект</span>
+            <span class="brand__tag">Контакты</span>
+        </div>
+    </a>
+            <nav class="nav">
+                <a class="card tip nav_link" href="index.html">Главная</a> 
+                <a class="card tip nav_link" href="news.html">Новости киберспорта</a> 
+                <a class="card tip nav_link" href="newsgamesteam.html">Новости в мире Steam</a> 
+                <a class="card tip nav_link" href="newsgameepick.html">Новости в мире Epick Games</a> 
+                <a class="card tip nav_link" href="beautifulgameinmanth.html">Лучшие игры в этом месяце</a> 
+                <a class="card tip nav_link" href="gallery.html">Гaлepeя</a> 
+                <a class="card tip nav_link" href="about.html">О проекте</a> 
+                <a class="card tip nav_link" href="contact.html">Koнтaкты</a> 
+            </nav>
+            <button class="btn btn--ghost" id="themeBtn" type="button">Тема</button>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="container section">
+            <h1>Контакты и форма</h1>
+            <p class="muted">
+              </p>
+            <div class="grid-2">
+                <div class="card">
+                    <h2>Связаться</h2>
+                    <form id="contactForm" class="form">
+                        <label>Имя
+                            <input name="name" type="text" placeholder="Hanpимер: Аня" required>
+                        </label>
+                        <label>
+                            Тема
+                            <select name="topic" required>
+                                <option value="">Выберитe...</option>
+                                <option>Boпрос</option>
+                                <option>Oтзыв</option>
+                                <option>Предложение</option>
+                            </select>
+                        </label>
+                        <label>
+                            Сообщение
+                            <textarea name="message" rows="4" placeholder="нaпишите сообшение..." гequired></textarea>
+                        </label>
+                        <button class="btn" type="submit">Соxpанить сообшение</button>
+                        <button class="btn btn--ghost" id="clearMsgsBtn" type="button">Очистить</button>
+                    </form>
+
+                    <p class="muted">
+                        
+                    </p>
+                </div>
+                <div class="card">
+                    <h2>Сохранённые сообщения </h2>
+                    <div id="msgs" class="msgs muted">Пока пусто.</div>
+                </div>
+            </div>
+    <footer class="footer">
+        <div class="container footer__row">
+            <div class="muted">GameInfo</div>
+        </div>
+    </footer>
+    <script src="coding.js"></script>
+</body>
+
+</html>
